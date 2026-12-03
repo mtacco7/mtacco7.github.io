@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Health Widget</title><style>
+:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--bg:#fbfbfd;--card:#fff;--line:#e5e5ea;--accent:#5856d6}
+@media (prefers-color-scheme:dark){:root{--fg:#f5f5f7;--muted:#a1a1a6;--bg:#000;--card:#1c1c1e;--line:#2c2c2e;--accent:#7d7aff}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:720px;margin:0 auto;padding:56px 24px 72px}h1{font-size:40px;line-height:1.1;margin:16px 0 8px;letter-spacing:-.02em}h2{font-size:22px;margin:36px 0 8px}
+p,li{color:var(--fg)}.lead{font-size:20px;color:var(--muted)}.muted{color:var(--muted);font-size:15px}a{color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin:24px 0}
+nav{display:flex;gap:18px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:15px}
+.rings{display:flex;gap:-10px}.rings svg{width:72px;height:72px}
+</style></head><body><main>
+<svg viewBox="0 0 100 100" width="72" height="72" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="9"><circle cx="50" cy="50" r="42" stroke="#0a84ff" opacity=".22"/><circle cx="50" cy="50" r="42" stroke="#0a84ff" stroke-dasharray="180 264" transform="rotate(-90 50 50)"/><circle cx="50" cy="50" r="30" stroke="#30d158" opacity=".22"/><circle cx="50" cy="50" r="30" stroke="#30d158" stroke-dasharray="155 189" transform="rotate(-90 50 50)"/><circle cx="50" cy="50" r="18" stroke="#7d7aff" opacity=".22"/><circle cx="50" cy="50" r="18" stroke="#7d7aff" stroke-dasharray="100 113" transform="rotate(-90 50 50)"/></g></svg>
+<h1>Health Widget</h1>
+<p class="lead">A personal Mac app and desktop widget that shows daily Strain, Readiness and Sleep from a Fitbit, using the Google Health API.</p>
+<div class="card">
+<h2 style="margin-top:0">What it does</h2>
+<ul>
+<li><b>Strain (0–21)</b>: how hard your heart worked today, based on heart-rate reserve.</li>
+<li><b>Readiness (0–100)</b>: this morning's HRV and resting heart rate compared with your own recent baseline, plus last night's sleep.</li>
+<li><b>Sleep score (0–100)</b>: duration, deep and REM sleep, and restoration, with a sleep-stage chart.</li>
+</ul>
+</div>
+<h2>How your data is handled</h2>
+<p>Health Widget asks Google for <b>read-only</b> access to your sleep, activity and heart data. Everything is fetched directly from Google to your own computer and processed there. There is no Health Widget server, and no data is sent anywhere else. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+<p class="muted">Health Widget is a personal project. It is not affiliated with or endorsed by Google or Fitbit.</p>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</main></body></html>
